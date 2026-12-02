@@ -1,12 +1,9 @@
-## Screenshots
-
-Main window:  
-![Main window](screenshots/main_window.png)
-
 # File Manager (wxWidgets)
 
 A simplified graphical file manager implemented in **C++** using **wxWidgets**.  
 This project was built as part of a university assignment to demonstrate GUI programming, file system operations, and event-driven design in C++.
+
+![Main window](screenshots/main_window.png)
 
 ---
 
@@ -42,7 +39,25 @@ The file manager supports all core file operations and a simple GUI interface:
 
 ---
 
-## Usage
-1. Clone the repository:  
-   ```bash
-   git clone https://github.com/lance-zou-k/file-manager-wxwidgets.git
+## Build and Run
+
+Requires a C++17 compiler and wxWidgets 3.x.
+
+Install wxWidgets:
+
+```bash
+sudo apt install libwxgtk3.2-dev    # Ubuntu / Debian
+```
+
+```bash
+brew install wxwidgets              # macOS
+```
+
+Then build and run:
+
+```bash
+git clone https://github.com/lance-zou-k/file-manager-wxwidgets.git
+cd file-manager-wxwidgets
+make
+./FileManager
+```
